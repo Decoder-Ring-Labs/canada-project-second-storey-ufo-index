@@ -1,0 +1,51 @@
+{
+  "title": "Canada UFO Files (Project Second Storey, 1952-1969): Full Cleaned OCR Text and Page-Provenance Index",
+  "upload_type": "dataset",
+  "description": "Full cleaned OCR text and document-level index of all 139 segmented records (485 pages; 560,958 characters; 85,237 words) from Library and Archives Canada Access to Information release A-2024-05959 covering Project Second Storey (1952-1969), Canada's interdepartmental Defence Research Board UFO committee chaired by astronomer Peter Millman. Includes exact PDF page provenance (source-pages.csv) and recovers key entities missed by legacy OCR. Published by Decoder Ring Labs, LLC (The Octopus Files). Canonical cabinet guide: https://theoctopusfiles.com/cabinets/second-storey/ | Open datasets hub: https://theoctopusfiles.com/datasets/ | Website: https://theoctopusfiles.com/",
+  "creators": [
+    {
+      "name": "Billiot, Joseph",
+      "affiliation": "Decoder Ring Labs, LLC (The Octopus Files)"
+    }
+  ],
+  "keywords": [
+    "UFO",
+    "UAP",
+    "Project Second Storey",
+    "Library and Archives Canada",
+    "ATIP",
+    "declassified documents",
+    "OCR",
+    "Cold War",
+    "The Octopus Files"
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://theoctopusfiles.com/cabinets/second-storey/",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://theoctopusfiles.com/datasets/canada-project-second-storey/",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/jdbillio/canada-project-second-storey-ufo-index",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://theoctopusfiles.com/",
+      "relation": "isPartOf",
+      "scheme": "url",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Underlying Canadian public-record release via Library and Archives Canada Access to Information request A-2024-05959. Segmentation, titles, page provenance, and cleaned OCR dataset licensed CC BY 4.0 by Decoder Ring Labs, LLC."
+}
