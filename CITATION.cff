@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Canada UFO Files: Project Second Storey Index (1952–1969)"
+message: "If you use this archival index, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Decoder Ring Labs, LLC"
+    website: "https://decoderringlabs.com"
+repository-code: "https://github.com/Decoder-Ring-Labs/canada-project-second-storey-ufo-index"
+url: "https://theoctopusfiles.com/cabinets/second-storey/"
+license: CC-BY-4.0
